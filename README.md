@@ -19,7 +19,9 @@ I'm currently looking for **internships** and **research opportunities** in data
 
 ## Projects
 
-I'm working on a few projects right now and will share them here as they come together. Check back soon, or look at my repositories to see what's in progress.
+**[Segwave](https://github.com/evelynpaik08-cyber/segwave)**: a web app that turns a playlist into a DJ set. It scores possible sets by BPM, key and energy, searches for a strong order using simulated annealing, and shows beginners how to mix each song into the next.
+
+*Next.js · TypeScript · built with Claude Code*
 
 ## Contact
 
